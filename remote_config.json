@@ -13,9 +13,9 @@
   "contact_username": "numidstream",
   "contact_actif": true,
   "update_enabled": true,
-  "latest_version_code": 11,
-  "latest_version_name": "1.0.8",
-  "apk_url": "https://github.com/HabibAdt96/numids-releases/releases/download/v1.0.8/numids.apk",
-  "sha256": "c604ad6992dfa1ac6117ca92a3ed3230b2a3e111199780077e3df1a3c3272217",
-  "update_message": "Écran de veille automatique rectifié"
+  "latest_version_code": 12,
+  "latest_version_name": "1.0.9",
+  "apk_url": "https://github.com/HabibAdt96/numids-releases/releases/download/v1.0.9/numids.apk",
+  "sha256": "a28f128a845e80ccd9968fb6c78552fea016507ac9fe291d4bc155e9746b0669",
+  "update_message": ""
 }
